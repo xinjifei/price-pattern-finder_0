@@ -13,12 +13,20 @@ analysis/
 │       ├── forward_return_paths.csv
 │       ├── forward_return_summary.csv
 │       └── forward_return_paths.png
-└── random_control/
-    ├── random_control.py         # 随机 20 日窗口对照组
+├── random_control/
+│   ├── random_control.py         # 随机 20 日窗口对照组
+│   └── output/
+│       ├── random_control_paths.csv
+│       ├── random_control_summary.csv
+│       ├── random_control_paths.png
+│       ├── comparison_summary.csv
+│       └── hit_vs_control.png
+└── evidence_test/
+    ├── evidence_test.py          # 命中组 vs 随机基线的蒙特卡洛检验
+    ├── plan.md
+    ├── conclusion.md
     └── output/
-        ├── random_control_paths.csv
-        ├── random_control_summary.csv
-        ├── random_control_paths.png
-        ├── comparison_summary.csv
-        └── hit_vs_control.png
+        ├── random_baseline_<seed>.csv
+        ├── seed_comparison.csv
+        └── random_baseline_vs_hits.png
 ```
